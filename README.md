@@ -4,7 +4,7 @@
 
 > Curated collection of AI agent frameworks, orchestration tools & multi-agent platforms — auto-collected from GitHub
 
-![Total](https://img.shields.io/badge/Total-6351-blue?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-28036k%2B-yellow?style=flat-square) ![Today](https://img.shields.io/badge/Today-35-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-11-29-orange?style=flat-square)
+![Total](https://img.shields.io/badge/Total-6361-blue?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-28119k%2B-yellow?style=flat-square) ![Today](https://img.shields.io/badge/Today-10-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026-11-30-orange?style=flat-square)
 
 ---
 
@@ -20,18 +20,18 @@
 |----------|------:|------:|
 | 🏗️ General Frameworks | 1127 | █████ 17.7% |
 | 👥 Multi-Agent | 525 | ██ 8.3% |
-| 💻 Coding Agents | 1615 | ████████ 25.4% |
+| 💻 Coding Agents | 1622 | ████████ 25.5% |
 | 🌐 Browser Agents | 557 | ██ 8.8% |
-| 🔀 Workflow & Orchestration | 1007 | █████ 15.9% |
+| 🔀 Workflow & Orchestration | 1008 | █████ 15.8% |
 | 📚 RAG & Knowledge | 482 | ██ 7.6% |
-| 💬 Chat & Conversational | 325 | █ 5.1% |
+| 💬 Chat & Conversational | 327 | █ 5.1% |
 | ⚡ Automation & RPA | 107 | █ 1.7% |
 | 🔬 Research & Papers | 123 | █ 1.9% |
 | 📦 Others | 483 | ██ 7.6% |
 
 ---
 
-## 🔥 Daily Trending (2026-11-29)
+## 🔥 Daily Trending (2026-11-30)
 
 | # | Project | ⭐ | 📈 Gain | Description |
 |:-:|---------|---:|-------:|-------------|
@@ -39,22 +39,22 @@
 | 2 | [nirholas/claude-code](https://github.com/nirholas/claude-code) | 6,368 | +6062 | Claude Code is an agentic coding tool that lives in your ter |
 | 3 | [chopratejas/headroom](https://github.com/chopratejas/headroom) | 42,897 | +2527 | The Context Optimization Layer for LLM Applications |
 | 4 | [block/goose](https://github.com/block/goose) | 37,609 | +1467 | an open source, extensible AI agent that goes beyond code su |
-| 5 | [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | 17,352 | +1137 | Auto Ontology is a Python framework for building semantic, g |
+| 5 | [morluto/rea](https://github.com/morluto/rea) | 484,173 | +1388 | Reverse engineer anything with agents, from app behavior dow |
 | 6 | [stablyai/orca](https://github.com/stablyai/orca) | 130,501 | +1096 | Orca is the next-gen IDE for building with coding agents |
-| 7 | [morluto/rea](https://github.com/morluto/rea) | 482,785 | +1078 | Reverse engineer anything with agents, from app behavior dow |
-| 8 | [AhmadHassan-BTed/OpenOPC-Shadow-Adapter](https://github.com/AhmadHassan-BTed/OpenOPC-Shadow-Adapter) | 1,603 | +1012 | Zero-modification Human-in-the-Loop adapter for OpenOPC's ag |
-| 9 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 186,220 | +989 | The agent harness performance optimization system. Skills, i |
-| 10 | [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem) | 2,891 | +934 | Semantic version control — entity-level diffs, blame, and im |
+| 7 | [AhmadHassan-BTed/OpenOPC-Shadow-Adapter](https://github.com/AhmadHassan-BTed/OpenOPC-Shadow-Adapter) | 1,603 | +1012 | Zero-modification Human-in-the-Loop adapter for OpenOPC's ag |
+| 8 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 186,220 | +989 | The agent harness performance optimization system. Skills, i |
+| 9 | [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem) | 2,891 | +934 | Semantic version control — entity-level diffs, blame, and im |
+| 10 | [obra/superpowers](https://github.com/obra/superpowers) | 330,344 | +869 | An agentic skills framework & software development methodolo |
 | 11 | [Fei2411/DeepSeek-Bot](https://github.com/Fei2411/DeepSeek-Bot) | 3,815 | +819 | A team of long-lived bots for DeepSeek Harness, with main bo |
 | 12 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 149,655 | +788 | A cross-platform desktop All-in-One assistant for Claude Cod |
-| 13 | [obra/superpowers](https://github.com/obra/superpowers) | 329,475 | +770 | An agentic skills framework & software development methodolo |
-| 14 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | 8,942 | +692 | Avoid common App Store and Google Play rejections. Open play |
-| 15 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 34,359 | +651 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 16 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 201,113 | +646 | Makes your AI agent think like the laziest senior dev in the |
+| 13 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 201,897 | +784 | Makes your AI agent think like the laziest senior dev in the |
+| 14 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 213,380 | +758 | 🔥 The Web Data API for AI - Power AI agents with clean web d |
+| 15 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 77,896 | +748 | AI agent skill that researches any topic across Reddit, X, Y |
+| 16 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 19,141 | +731 | AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、 |
 | 17 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 85,619 | +624 | Write HTML. Render video. Built for agents. |
-| 18 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 212,622 | +621 | 🔥 The Web Data API for AI - Power AI agents with clean web d |
-| 19 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 312,731 | +581 | The agent harness performance optimization system. Skills, i |
-| 20 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 77,148 | +539 | AI agent skill that researches any topic across Reddit, X, Y |
+| 18 | [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | 17,951 | +599 | Auto Ontology is a Python framework for building semantic, g |
+| 19 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 34,953 | +594 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 20 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 313,320 | +589 | The agent harness performance optimization system. Skills, i |
 
 ---
 
@@ -62,11 +62,11 @@
 
 - [🏗️ General Frameworks](#framework) (1127)
 - [👥 Multi-Agent](#multi-agent) (525)
-- [💻 Coding Agents](#coding) (1615)
+- [💻 Coding Agents](#coding) (1622)
 - [🌐 Browser Agents](#browser) (557)
-- [🔀 Workflow & Orchestration](#workflow) (1007)
+- [🔀 Workflow & Orchestration](#workflow) (1008)
 - [📚 RAG & Knowledge](#rag) (482)
-- [💬 Chat & Conversational](#chatbot) (325)
+- [💬 Chat & Conversational](#chatbot) (327)
 - [⚡ Automation & RPA](#automation) (107)
 - [🔬 Research & Papers](#research) (123)
 - [📦 Others](#other) (483)
@@ -77,46 +77,46 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [morluto/rea](https://github.com/morluto/rea) | 482,785 | TypeScript | Reverse engineer anything with agents, from app behavior down to nativ |
-| [obra/superpowers](https://github.com/obra/superpowers) | 329,475 | Shell | An agentic skills framework & software development methodology that wo |
-| [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159,707 | Java | Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,135 | Python | The agent engineering platform |
+| [morluto/rea](https://github.com/morluto/rea) | 484,173 | TypeScript | Reverse engineer anything with agents, from app behavior down to nativ |
+| [obra/superpowers](https://github.com/obra/superpowers) | 330,344 | Shell | An agentic skills framework & software development methodology that wo |
+| [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159,726 | Java | Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,182 | Python | The agent engineering platform |
 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 149,655 | Rust | A cross-platform desktop All-in-One assistant for Claude Code, Codex,  |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | 124,638 | TypeScript | AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libr |
-| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124,089 | Python | TradingAgents: Multi-Agents LLM Financial Trading Framework |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | 124,841 | TypeScript | AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libr |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124,185 | Python | TradingAgents: Multi-Agents LLM Financial Trading Framework |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 85,619 | HTML | Write HTML. Render video. Built for agents. |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 82,641 | TypeScript | 🌊 The leading agent orchestration platform for Claude. Deploy intellig |
-| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 81,220 | Jupyter Notebook | 12 Lessons to Get Started Building AI Agents |
-| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 80,440 | MDX | 🐙 Guides, papers, lessons, notebooks and resources for prompt engineer |
-| [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 75,853 | Python | Open Data Platform for analysts, quants and AI agents. |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 82,687 | TypeScript | 🌊 The leading agent orchestration platform for Claude. Deploy intellig |
+| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 81,286 | Jupyter Notebook | 12 Lessons to Get Started Building AI Agents |
+| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 80,464 | MDX | 🐙 Guides, papers, lessons, notebooks and resources for prompt engineer |
+| [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 75,910 | Python | Open Data Platform for analysts, quants and AI agents. |
 | [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB) | 73,682 | Python | Financial data platform for analysts, quants and AI agents. |
-| [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,513 | Python | 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natura |
-| [upstash/context7](https://github.com/upstash/context7) | 65,625 | TypeScript | Context7 Platform -- Up-to-date docs for AI agents |
+| [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,528 | Python | 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natura |
+| [upstash/context7](https://github.com/upstash/context7) | 65,681 | TypeScript | Context7 Platform -- Up-to-date docs for AI agents |
 | [geekan/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 64,757 | Python | 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natura |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 63,282 | JavaScript | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, |
-| [microsoft/autogen](https://github.com/microsoft/autogen) | 61,965 | Python | A programming framework for agentic AI |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,354 | Python | Framework for orchestrating role-playing, autonomous AI agents. By fos |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 58,901 | Python | A set of ready to use Agent Skills for research, science, engineering, |
-| [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | 52,929 | JavaScript | The largest open-source library of animated, interactive, and customiz |
-| [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46,551 | Python | Streamlit — The agent-native framework for data apps and dashboards. |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 63,527 | JavaScript | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, |
+| [microsoft/autogen](https://github.com/microsoft/autogen) | 61,964 | Python | A programming framework for agentic AI |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,379 | Python | Framework for orchestrating role-playing, autonomous AI agents. By fos |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,027 | Python | A set of ready to use Agent Skills for research, science, engineering, |
+| [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | 53,015 | JavaScript | The largest open-source library of animated, interactive, and customiz |
+| [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46,565 | Python | Streamlit — The agent-native framework for data apps and dashboards. |
 | [badlogic/pi-mono](https://github.com/badlogic/pi-mono) | 45,783 | TypeScript | AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libr |
 | [joaomdmoura/CrewAI](https://github.com/crewAIInc/crewAI) | 45,102 | Python | Framework for orchestrating role-playing, autonomous AI agents. By fos |
 | [joaomdmoura/crewAI](https://github.com/crewAIInc/crewAI) | 45,102 | Python | Framework for orchestrating role-playing, autonomous AI agents. By fos |
 | [joaomdmoura/crewai](https://github.com/crewAIInc/crewAI) | 45,102 | Python | Framework for orchestrating role-playing, autonomous AI agents. By fos |
 | [chopratejas/headroom](https://github.com/chopratejas/headroom) | 42,897 | Python | The Context Optimization Layer for LLM Applications |
-| [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | 42,187 | Jupyter Notebook | In-depth tutorials on LLMs, RAGs and real-world AI agent applications. |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 41,664 | Python | Community-contributed instructions, agents, skills, and configurations |
-| [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41,326 | JavaScript | ToolJet is the open-source foundation of ToolJet AI - the AI-native pl |
-| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,232 | Python | :hedgehog: PostHog is the leading platform for building self-driving p |
+| [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | 42,195 | Jupyter Notebook | In-depth tutorials on LLMs, RAGs and real-world AI agent applications. |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 41,685 | Python | Community-contributed instructions, agents, skills, and configurations |
+| [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41,332 | JavaScript | ToolJet is the open-source foundation of ToolJet AI - the AI-native pl |
+| [PostHog/posthog](https://github.com/PostHog/posthog) | 41,253 | Python | :hedgehog: PostHog is the leading platform for building self-driving p |
 | [mindsdb/mindsdb](https://github.com/mindsdb/mindsdb) | 39,164 | Python | Query Engine for AI Analytics: Build self-reasoning agents across all  |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 37,970 | TypeScript | 🪢 Open source LLM engineering platform: LLM Observability, metrics, ev |
-| [medusajs/medusa](https://github.com/medusajs/medusa) | 37,495 | TypeScript | The world's most flexible commerce platform for agents and developers |
-| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 36,064 | TypeScript | DeepSeek-native AI coding agent for your terminal. Engineered around p |
-| [alibaba/nacos](https://github.com/alibaba/nacos) | 33,547 | Java | an easy-to-use dynamic service discovery, configuration and service ma |
-| [trycua/cua](https://github.com/trycua/cua) | 33,240 | Python | Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, a |
-| [SigNoz/signoz](https://github.com/SigNoz/signoz) | 32,753 | TypeScript | SigNoz is an open-source, OpenTelemetry-native observability platform  |
-| [dream-num/univer](https://github.com/dream-num/univer) | 32,107 | TypeScript | The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 31,378 | TypeScript | Make Any Website & Tool Your CLI. A universal CLI Hub and AI-native ru |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38,004 | TypeScript | 🪢 Open source LLM engineering platform: LLM Observability, metrics, ev |
+| [medusajs/medusa](https://github.com/medusajs/medusa) | 37,518 | TypeScript | The world's most flexible commerce platform for agents and developers |
+| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 36,058 | TypeScript | DeepSeek-native AI coding agent for your terminal. Engineered around p |
+| [alibaba/nacos](https://github.com/alibaba/nacos) | 33,549 | Java | an easy-to-use dynamic service discovery, configuration and service ma |
+| [trycua/cua](https://github.com/trycua/cua) | 33,335 | Python | Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, a |
+| [SigNoz/signoz](https://github.com/SigNoz/signoz) | 32,763 | TypeScript | SigNoz is an open-source, OpenTelemetry-native observability platform  |
+| [dream-num/univer](https://github.com/dream-num/univer) | 32,210 | TypeScript | The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 31,483 | TypeScript | Make Any Website & Tool Your CLI. A universal CLI Hub and AI-native ru |
 
 ---
 
@@ -126,43 +126,43 @@
 |---------|---:|:--------:|-------------|
 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | 84,005 | TypeScript | The ultimate space for work and life — to find, build, and collaborate |
 | [lobehub/lobe-chat](https://github.com/lobehub/lobehub) | 73,041 | TypeScript | The ultimate space for work and life — to find, build, and collaborate |
-| [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | 45,078 | TypeScript | Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent |
-| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 41,122 | TypeScript | Teams-first Multi-agent orchestration for Claude Code |
-| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39,269 | Python | "Vibe-Trading: Your Personal Trading Agent" |
-| [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev) | 34,902 | Python | ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration |
-| [openai/symphony](https://github.com/openai/symphony) | 28,204 | Elixir | Symphony turns project work into isolated, autonomous implementation r |
-| [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code) | 24,236 | TypeScript | Roo Code gives you a whole dev team of AI agents in your code editor. |
-| [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) | 23,416 | Python | "AI-Trader: 100% Fully-Automated Trading Powered by Agent Swarm Intell |
+| [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | 45,167 | TypeScript | Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent |
+| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 41,129 | TypeScript | Teams-first Multi-agent orchestration for Claude Code |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39,353 | Python | "Vibe-Trading: Your Personal Trading Agent" |
+| [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev) | 34,905 | Python | ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration |
+| [openai/symphony](https://github.com/openai/symphony) | 28,224 | Elixir | Symphony turns project work into isolated, autonomous implementation r |
+| [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code) | 24,234 | TypeScript | Roo Code gives you a whole dev team of AI agents in your code editor. |
+| [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) | 23,434 | Python | "AI-Trader: 100% Fully-Automated Trading Powered by Agent Swarm Intell |
 | [openai/swarm](https://github.com/openai/swarm) | 22,187 | Python | Educational framework exploring ergonomic, lightweight multi-agent orc |
-| [gastownhall/gastown](https://github.com/gastownhall/gastown) | 18,943 | Go | Gas Town - multi-agent workspace manager |
-| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 15,273 | Go | Run and supervise teams of coding agents from planning to merge. Any h |
+| [gastownhall/gastown](https://github.com/gastownhall/gastown) | 18,956 | Go | Gas Town - multi-agent workspace manager |
+| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 15,319 | Go | Run and supervise teams of coding agents from planning to merge. Any h |
 | [steveyegge/gastown](https://github.com/steveyegge/gastown) | 13,300 | Go | Gas Town - multi-agent workspace manager |
+| [nightly-labs/openbot](https://github.com/nightly-labs/openbot) | 12,809 | TypeScript | A local-first desktop workspace for persistent AI teammates. Run Codex |
 | [Untrivial-ai/agent-orchestrator](https://github.com/Untrivial-ai/agent-orchestrator) | 12,719 | Go | Agent IDE that enables you to manage fleets of coding agents. It comes |
-| [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 12,634 | Python | A smarter, self-hosted AI assistant — multi-user, multi-agent. |
-| [nightly-labs/openbot](https://github.com/nightly-labs/openbot) | 12,414 | TypeScript | A local-first desktop workspace for persistent AI teammates. Run Codex |
-| [Nasiko-Labs/nasiko](https://github.com/Nasiko-Labs/nasiko) | 11,920 | Python | Developer Control Plane for your AI Agents |
-| [spinabot/brigade](https://github.com/spinabot/brigade) | 11,394 | TypeScript | Brigade — Your personal intelligence, built enterprise-grade |
-| [alvinunreal/oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) | 10,396 | TypeScript | Lean, fine tuned Opencode multi agent suite · Mix any models · Auto de |
+| [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 12,675 | Python | A smarter, self-hosted AI assistant — multi-user, multi-agent. |
+| [Nasiko-Labs/nasiko](https://github.com/Nasiko-Labs/nasiko) | 11,914 | Python | Developer Control Plane for your AI Agents |
+| [spinabot/brigade](https://github.com/spinabot/brigade) | 11,395 | TypeScript | Brigade — Your personal intelligence, built enterprise-grade |
+| [alvinunreal/oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) | 10,412 | TypeScript | Lean, fine tuned Opencode multi agent suite · Mix any models · Auto de |
 | [Narcooo/inkos](https://github.com/Narcooo/inkos) | 9,924 | TypeScript | Multi-agent novel production system — AI agents autonomously write, au |
-| [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot) | 9,277 | JavaScript | A team of long-lived bots for DeepSeek Harness, with main bots, bot-to |
-| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 9,085 | JavaScript | The AI-native engine for teams and their agents. Multi-harness, multi- |
-| [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) | 8,965 | Python | A structured, trilingual (繁中 / 简中 / English) learning roadmap for agen |
-| [TeamWiseFlow/xiaobei](https://github.com/TeamWiseFlow/xiaobei) | 8,767 | Python | 为 OPC/中小微企业老板们量身打造的"AI 搞钱搭子" |
+| [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot) | 9,416 | JavaScript | A team of long-lived bots for DeepSeek Harness, with main bots, bot-to |
+| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 9,230 | JavaScript | The AI-native engine for teams and their agents. Multi-harness, multi- |
+| [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) | 8,972 | Python | A structured, trilingual (繁中 / 简中 / English) learning roadmap for agen |
+| [TeamWiseFlow/xiaobei](https://github.com/TeamWiseFlow/xiaobei) | 8,770 | Python | 为 OPC/中小微企业老板们量身打造的"AI 搞钱搭子" |
 | [Fei2411/DS-Bot](https://github.com/Fei2411/DS-Bot) | 8,759 | JavaScript | A team of long-lived bots for DeepSeek Harness, with main bots, bot-to |
 | [AgentWrapper/agent-orchestrator](https://github.com/AgentWrapper/agent-orchestrator) | 8,617 | TypeScript | Agentic orchestrator for parallel coding agents — plans tasks, spawns  |
-| [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | 8,139 | TypeScript | Open-source multi-agent AI desktop client — build and command your AI  |
-| [ringhyacinth/Star-Office-UI](https://github.com/ringhyacinth/Star-Office-UI) | 7,599 | HTML | A pixel office for your OpenClaw: turn invisible work states into a co |
-| [Human-Agent-Society/reef](https://github.com/Human-Agent-Society/reef) | 7,581 | Python | Infrastructure for continually self‑improving agents |
+| [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | 8,145 | TypeScript | Open-source multi-agent AI desktop client — build and command your AI  |
+| [ringhyacinth/Star-Office-UI](https://github.com/ringhyacinth/Star-Office-UI) | 7,602 | HTML | A pixel office for your OpenClaw: turn invisible work states into a co |
+| [Human-Agent-Society/reef](https://github.com/Human-Agent-Society/reef) | 7,575 | Python | Infrastructure for continually self‑improving agents |
 | [ComposioHQ/agent-orchestrator](https://github.com/ComposioHQ/agent-orchestrator) | 7,425 | TypeScript | Agentic orchestrator for parallel coding agents — plans tasks, spawns  |
-| [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | 7,400 | TypeScript | AI-native open-source design tool. Design-as-Code.Prompt to UI on canv |
-| [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | 7,166 | TypeScript | autonomous red teaming platform; multi-agent offensive-security meta-h |
-| [The-Swarm-Corporation/AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge) | 6,752 | Python | Build your autonomous hedge fund in minutes. AutoHedge harnesses the p |
-| [agentscope-ai/AgentTeams](https://github.com/agentscope-ai/AgentTeams) | 6,171 | Go | An open-source Collaborative Multi-Agent OS for transparent, human-in- |
+| [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | 7,406 | TypeScript | AI-native open-source design tool. Design-as-Code.Prompt to UI on canv |
+| [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | 7,178 | TypeScript | autonomous red teaming platform; multi-agent offensive-security meta-h |
+| [The-Swarm-Corporation/AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge) | 6,760 | Python | Build your autonomous hedge fund in minutes. AutoHedge harnesses the p |
+| [agentscope-ai/AgentTeams](https://github.com/agentscope-ai/AgentTeams) | 6,184 | Go | An open-source Collaborative Multi-Agent OS for transparent, human-in- |
 | [JackChen-me/open-multi-agent](https://github.com/JackChen-me/open-multi-agent) | 6,075 | TypeScript | Production-grade multi-agent orchestration framework. Model-agnostic,  |
 | [kuafuai/DevOpsGPT](https://github.com/kuafuai/DevOpsGPT) | 5,968 | HTML | Multi agent system for AI-driven software development. Combine LLM wit |
-| [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) | 5,849 | Python | AI-powered virtual executive team — a single coherent executive person |
+| [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) | 5,852 | Python | AI-powered virtual executive team — a single coherent executive person |
 | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | 5,803 | Python | AI-powered virtual executive team — a single coherent executive person |
-| [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) | 5,592 | TypeScript | The best DeepSeek Harness plugin for context insight and management, w |
+| [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) | 5,618 | TypeScript | The best DeepSeek Harness plugin for context insight and management, w |
 | [MrLesk/Backlog.md](https://github.com/MrLesk/Backlog.md) | 5,534 | TypeScript | Backlog.md - A tool for managing project collaboration between humans  |
 
 ---
@@ -171,46 +171,46 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 312,731 | JavaScript | The agent harness performance optimization system. Skills, instincts,  |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 229,910 | TypeScript | The open source coding agent. |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 201,113 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,701 | Rust | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyC |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 313,320 | JavaScript | The agent harness performance optimization system. Skills, instincts,  |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 230,138 | TypeScript | The open source coding agent. |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 201,897 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,694 | Rust | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyC |
 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 186,220 | JavaScript | The agent harness performance optimization system. Skills, instincts,  |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 157,461 | Shell | Claude Code is an agentic coding tool that lives in your terminal, und |
-| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 144,920 | - | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devi |
-| [openai/codex](https://github.com/openai/codex) | 136,748 | Rust | Lightweight coding agent that runs in your terminal |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 157,578 | Shell | Claude Code is an agentic coding tool that lives in your terminal, und |
+| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 144,940 | - | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devi |
+| [openai/codex](https://github.com/openai/codex) | 136,864 | Rust | Lightweight coding agent that runs in your terminal |
 | [stablyai/orca](https://github.com/stablyai/orca) | 130,501 | TypeScript | Orca is the next-gen IDE for building with coding agents |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 129,695 | HTML | Collection of DESIGN.md files that capture design systems from popular |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 123,616 | Go | 🪨 why use many token when few token do trick. Viral skill + proxy for  |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 122,825 | - | Taste-Skill (High-Agency Frontend) - gives your AI good taste. stops t |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 121,166 | Shell | Production-grade engineering skills for AI coding agents. |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 118,752 | Rust | The design vocabulary for your coding agent. Steer with polish and bol |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 115,781 | Python | Give your AI agent eyes to see the entire internet. Read & search Twit |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 110,125 | TypeScript | 🎨 The Vibe Design Workspace & the open-source Claude Design alternativ |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 101,346 | HTML | Agent skill for beautiful, verifiable architecture, workflow, sequence |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,538 | Python | 🙌 OpenHands: AI-Driven Development |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 85,447 | JavaScript | Open-source AI job search: scan job portals, evaluate listings into a  |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 84,187 | Python | World's first open-source, agentic video production system. 12 product |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81,114 | Python | Compress tool outputs, logs, files, and RAG chunks before they reach t |
-| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 81,048 | TypeScript | Bash is all you need -  A nano Claude Code–like agent, built from 0 to |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 129,904 | HTML | Collection of DESIGN.md files that capture design systems from popular |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 123,832 | Go | 🪨 why use many token when few token do trick. Viral skill + proxy for  |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 123,379 | - | Taste-Skill (High-Agency Frontend) - gives your AI good taste. stops t |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 121,499 | Shell | Production-grade engineering skills for AI coding agents. |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 119,275 | Rust | The design vocabulary for your coding agent. Steer with polish and bol |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 116,087 | Python | Give your AI agent eyes to see the entire internet. Read & search Twit |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 110,313 | TypeScript | 🎨 The Vibe Design Workspace & the open-source Claude Design alternativ |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 101,647 | HTML | Agent skill for beautiful, verifiable architecture, workflow, sequence |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,603 | Python | 🙌 OpenHands: AI-Driven Development |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 85,652 | JavaScript | Open-source AI job search: scan job portals, evaluate listings into a  |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 84,438 | Python | World's first open-source, agentic video production system. 12 product |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81,186 | Python | Compress tool outputs, logs, files, and RAG chunks before they reach t |
+| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 81,096 | TypeScript | Bash is all you need -  A nano Claude Code–like agent, built from 0 to |
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 80,950 | TypeScript | Graphs that teach > graphs that impress. Turn any code into an interac |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 79,849 | JavaScript | A coding-agent skill for multi-phase security audits with independentl |
-| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 79,121 | TypeScript | Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenC |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 80,343 | JavaScript | A coding-agent skill for multi-phase security audits with independentl |
+| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 79,227 | TypeScript | Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenC |
 | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | 77,979 | Python | World's first open-source, agentic video production system. 11 pipelin |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 77,148 | Python | AI agent skill that researches any topic across Reddit, X, YouTube, HN |
-| [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | 74,858 | MDX | 🗂 The essential checklist for modern web development, for humans and A |
-| [blader/humanizer](https://github.com/blader/humanizer) | 74,829 | Python | Agent skill that removes signs of AI-generated writing from text |
-| [cline/cline](https://github.com/cline/cline) | 71,979 | TypeScript | Autonomous coding agent right in your IDE, capable of creating/editing |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 77,896 | Python | AI agent skill that researches any topic across Reddit, X, YouTube, HN |
+| [blader/humanizer](https://github.com/blader/humanizer) | 75,246 | Python | Agent skill that removes signs of AI-generated writing from text |
+| [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | 74,888 | MDX | 🗂 The essential checklist for modern web development, for humans and A |
+| [cline/cline](https://github.com/cline/cline) | 71,997 | TypeScript | Autonomous coding agent right in your IDE, capable of creating/editing |
 | [santifer/career-ops](https://github.com/santifer/career-ops) | 69,545 | Go | AI-powered job search system built on Claude Code. 14 skill modes, Go  |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 69,499 | HTML | from vibe coding to agentic engineering - practice makes claude perfec |
-| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 68,998 | Python | A lightweight coding agent for open models like Deepseek, Kimi, and Qw |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 69,532 | HTML | from vibe coding to agentic engineering - practice makes claude perfec |
+| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 69,008 | Python | A lightweight coding agent for open models like Deepseek, Kimi, and Qw |
 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 68,643 | TypeScript | omo; the best agent harness - previously oh-my-opencode |
 | [OpenDevin/OpenDevin](https://github.com/OpenHands/OpenHands) | 68,529 | Python | 🙌 OpenHands: AI-Driven Development |
 | [OpenInterpreter/open-interpreter](https://github.com/openinterpreter/openinterpreter) | 64,277 | Rust | A lightweight coding agent for open models like Deepseek, Kimi, and Qw |
 | [KillianLucas/open-interpreter](https://github.com/openinterpreter/openinterpreter) | 63,856 | Python | A lightweight coding agent for open models like Deepseek, Kimi, and Qw |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 62,969 | - | A skill for your coding agent to stop it from burying the answer. ADHD |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 59,037 | Python | A curated list of awesome skills, hooks, slash-commands, agent orchest |
-| [multica-ai/multica](https://github.com/multica-ai/multica) | 58,337 | TypeScript | Multica turns coding agents into real teammates. Assign issues to an a |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 63,099 | - | A skill for your coding agent to stop it from burying the answer. ADHD |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 59,089 | Python | A curated list of awesome skills, hooks, slash-commands, agent orchest |
+| [multica-ai/multica](https://github.com/multica-ai/multica) | 58,469 | TypeScript | Multica turns coding agents into real teammates. Assign issues to an a |
 
 ---
 
@@ -218,46 +218,46 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 212,622 | TypeScript | 🔥 The Web Data API for AI - Power AI agents with clean web data |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 122,328 | Python | 🌐 Make websites accessible for AI agents. Automate tasks online with e |
-| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 88,122 | Python | Open-source web crawler and scraper for LLMs and AI agents: any websit |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 59,775 | TypeScript | Chrome DevTools for coding agents |
-| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 58,631 | TypeScript | The open-source cloud for agents & devs. Including Auth, Databases, St |
-| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 54,573 | Rust | Browser automation CLI for AI agents |
-| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 47,453 | TypeScript | A privacy-first, self-hosted, fully open source personal knowledge man |
-| [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | 39,598 | TypeScript | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI  |
-| [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) | 38,060 | Rust | The headless browser for AI agents and web scraping |
-| [1Panel-dev/1Panel](https://github.com/1Panel-dev/1Panel) | 37,546 | Go | 🔥 1Panel is a modern, open-source VPS control panel — and the only one |
-| [reworkd/AgentGPT](https://github.com/reworkd/AgentGPT) | 36,271 | TypeScript | 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser |
-| [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) | 32,674 | Python | An AI web agent that applies to jobs for you while you sleep. |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 213,380 | TypeScript | 🔥 The Web Data API for AI - Power AI agents with clean web data |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 122,391 | Python | 🌐 Make websites accessible for AI agents. Automate tasks online with e |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 88,165 | Python | Open-source web crawler and scraper for LLMs and AI agents: any websit |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 59,901 | TypeScript | Chrome DevTools for coding agents |
+| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 58,665 | TypeScript | The open-source cloud for agents & devs. Including Auth, Databases, St |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 54,732 | Rust | Browser automation CLI for AI agents |
+| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 47,469 | TypeScript | A privacy-first, self-hosted, fully open source personal knowledge man |
+| [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | 39,593 | TypeScript | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI  |
+| [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) | 38,286 | Rust | The headless browser for AI agents and web scraping |
+| [1Panel-dev/1Panel](https://github.com/1Panel-dev/1Panel) | 37,559 | Go | 🔥 1Panel is a modern, open-source VPS control panel — and the only one |
+| [reworkd/AgentGPT](https://github.com/reworkd/AgentGPT) | 36,270 | TypeScript | 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser |
+| [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) | 32,688 | Python | An AI web agent that applies to jobs for you while you sleep. |
 | [feder-cr/Jobs_Applier_AI_Agent_AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk) | 32,390 | Python | AIHawk aims to easy job hunt process by automating the job application |
 | [feder-cr/invisible_dots](https://github.com/feder-cr/invisible_dots) | 32,370 | TypeScript | Open-source, self-hosted alternative to OpenAI Dots, Grok Bot. Built t |
 | [feder-cr/dots](https://github.com/feder-cr/dots) | 31,782 | Python | Open-source dots for the web: an AI agent with its own browser, one th |
 | [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server) | 31,623 | Python | Anti-detect agentic stealth browser: undetected browsing, browser auto |
 | [feder-cr/AIHawk](https://github.com/feder-cr/AIHawk) | 31,614 | Python | Born as an AI web agent that applied to jobs in bulk. Becoming a gener |
-| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 30,980 | Python | An autonomous agent that conducts deep research on any data using any  |
-| [alibaba/page-agent](https://github.com/alibaba/page-agent) | 29,780 | TypeScript | JavaScript in-page GUI agent. Control web interfaces with natural lang |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 27,313 | Rust | Agent Desktop gives any agent reliable computer use on the desktop. Bu |
-| [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 24,904 | TypeScript | The best browser for both you and your AI agents work in parallel. |
-| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 24,797 | Python | Fastest and cheapest web agent |
-| [lexmount/moli](https://github.com/lexmount/moli) | 24,623 | Rust | Best browser for AI agents, built in Rust. |
+| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,003 | Python | An autonomous agent that conducts deep research on any data using any  |
+| [alibaba/page-agent](https://github.com/alibaba/page-agent) | 29,779 | TypeScript | JavaScript in-page GUI agent. Control web interfaces with natural lang |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 27,486 | Rust | Agent Desktop gives any agent reliable computer use on the desktop. Bu |
+| [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 25,047 | TypeScript | The best browser for both you and your AI agents work in parallel. |
+| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 24,803 | Python | Fastest and cheapest web agent |
+| [lexmount/moli](https://github.com/lexmount/moli) | 24,713 | Rust | Best browser for AI agents, built in Rust. |
 | [browserbase/stagehand](https://github.com/browserbase/stagehand) | 24,297 | TypeScript | The SDK For Browser Agents |
-| [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | 21,615 | Python | 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker  |
-| [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 21,262 | Rust | 🚀 Fast and lightweight sandboxes for your apps and AI agents |
-| [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | 20,193 | Python | Tongyi Deep Research, the Leading Open-source Deep Research Agent |
-| [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) | 19,667 | Python | Hermes WebUI: The best way to use Hermes Agent from the web or from yo |
-| [browser-use/browser-harness](https://github.com/browser-use/browser-harness) | 19,298 | Python | Browser Harness | Self-healing harness that enables LLMs to complete a |
-| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 18,378 | TypeScript | The Apify MCP server enables your AI agents to extract data from socia |
-| [browser-use/web-ui](https://github.com/browser-use/web-ui) | 16,675 | Python | 🖥️ Run AI Agent in your browser. |
-| [budtmo/docker-android](https://github.com/budtmo/docker-android) | 16,208 | Python | Android in docker solution with noVNC supported, video recording, mcp  |
-| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 14,979 | Go | An open-source AI-first Identity and Access Management (IAM) /AI MCP & |
-| [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) | 14,538 | C++ | 🌐 The open-source Agentic browser; alternative to ChatGPT Atlas, Perpl |
-| [nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser) | 14,430 | TypeScript | Open-Source Chrome extension for AI-powered web automation. Run multi- |
+| [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | 21,639 | Python | 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker  |
+| [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 21,264 | Rust | 🚀 Fast and lightweight sandboxes for your apps and AI agents |
+| [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | 20,196 | Python | Tongyi Deep Research, the Leading Open-source Deep Research Agent |
+| [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) | 19,675 | Python | Hermes WebUI: The best way to use Hermes Agent from the web or from yo |
+| [browser-use/browser-harness](https://github.com/browser-use/browser-harness) | 19,310 | Python | Browser Harness | Self-healing harness that enables LLMs to complete a |
+| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 18,523 | TypeScript | The Apify MCP server enables your AI agents to extract data from socia |
+| [browser-use/web-ui](https://github.com/browser-use/web-ui) | 16,672 | Python | 🖥️ Run AI Agent in your browser. |
+| [budtmo/docker-android](https://github.com/budtmo/docker-android) | 16,214 | Python | Android in docker solution with noVNC supported, video recording, mcp  |
+| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 14,990 | Go | An open-source AI-first Identity and Access Management (IAM) /AI MCP & |
+| [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) | 14,541 | C++ | 🌐 The open-source Agentic browser; alternative to ChatGPT Atlas, Perpl |
+| [nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser) | 14,437 | TypeScript | Open-Source Chrome extension for AI-powered web automation. Run multi- |
 | [e2e-inc/e2e](https://github.com/e2e-inc/e2e) | 14,073 | TypeScript | Next generation e2e testing framework for web and mobile apps. |
 | [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase) | 13,222 | Python | 📊 Python APIs for Web Automation, Testing, and Scraping. CDP Mode laun |
-| [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser) | 12,546 | JavaScript | Headless browser automation server for AI agents to visit sites that a |
-| [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | 10,792 | Rust | Let AI agents use your real, logged-in browser without interrupting yo |
-| [wangzan101/Mika](https://github.com/wangzan101/Mika) | 10,236 | Kotlin | Mika — 你手机上的私人 AI 助理，替你操作 App、上网、把事办成。An on-device AI agent for Androi |
+| [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser) | 12,563 | JavaScript | Headless browser automation server for AI agents to visit sites that a |
+| [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | 10,820 | Rust | Let AI agents use your real, logged-in browser without interrupting yo |
+| [wangzan101/Mika](https://github.com/wangzan101/Mika) | 10,352 | Kotlin | Mika — 你手机上的私人 AI 助理，替你操作 App、上网、把事办成。An on-device AI agent for Androi |
 
 ---
 
@@ -265,46 +265,46 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 198,936 | Python | Python tool for converting files and office documents to Markdown. |
-| [langgenius/dify](https://github.com/langgenius/dify) | 162,101 | TypeScript | Production-ready platform for agentic workflow development. |
-| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,011 | Python | Langflow is a powerful tool for building and deploying AI-powered agen |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 118,072 | TypeScript | The open-source app everyone uses to manage agents at work |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 85,938 | Python | An open-source SuperAgent harness that researches, codes, and creates. |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 84,485 | Python | Transforms complex documents like PDFs into LLM-ready markdown/JSON fo |
-| [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) | 55,600 | TypeScript | Build AI Agents, Visually |
-| [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48,665 | Java | 【AI低代码平台】“低代码+零代码”双模驱动AI智能平台  AI low-code platform empowers enterprise |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 45,561 | Python | Build resilient language agents as graphs. |
-| [wshobson/agents](https://github.com/wshobson/agents) | 43,042 | Python | Intelligent automation and multi-agent orchestration for Claude Code |
-| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | 42,950 | Rust | Your Personal AI super intelligence. A brain that builds a local-first |
-| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 41,356 | Shell | Turn Claude Code into a full game dev studio — 48 AI agents, 36 workfl |
-| [continuedev/continue](https://github.com/continuedev/continue) | 36,589 | TypeScript | ⏩ Source-controlled AI checks, enforceable in CI. Powered by the open- |
-| [huggingface/agents-course](https://github.com/huggingface/agents-course) | 35,560 | MDX | This repository contains the Hugging Face Agents Course. |
-| [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | 32,525 | Java | Conductor is an event driven agentic orchestration platform providing  |
-| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 31,838 | TypeScript | Clone any viral video with AI agents. Not just a script, the whole wor |
-| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 31,664 | Python | Deep Agents is an agent harness built on langchain and langgraph. Deep |
-| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 30,926 | Python | A lightweight, powerful framework for multi-agent workflows |
-| [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30,389 | Java | Orchestrate everything, everywhere. The open-source control plane for  |
-| [labring/FastGPT](https://github.com/labring/FastGPT) | 30,120 | TypeScript | FastGPT is a knowledge-based platform built on the LLMs, offers a comp |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 28,134 | Python | Security scanner for AI agent skills. Detect vulnerabilities, maliciou |
-| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | 27,128 | MDX | Open-source AI orchestration framework for building context-engineered |
-| [pascalorg/editor](https://github.com/pascalorg/editor) | 25,871 | TypeScript | Open-source 3D architectural editor with a local CLI, MCP tools, and p |
-| [activepieces/activepieces](https://github.com/activepieces/activepieces) | 25,781 | TypeScript | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI a |
-| [NirDiamant/GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents) | 25,160 | Jupyter Notebook | This repository provides tutorials and implementations for various Gen |
-| [nocobase/nocobase](https://github.com/nocobase/nocobase) | 25,048 | TypeScript | NocoBase is an open-source AI + no-code platform for building business |
-| [comet-ml/opik](https://github.com/comet-ml/opik) | 23,526 | Python | Debug, evaluate, and monitor your LLM applications, RAG systems, and a |
-| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 23,198 | TypeScript | Toonflow 是开源 AI 创作平台，融合无限画布、AI Agent 与可视化工作流，支持图像生成、视频生成、智能分镜及短剧创作。支持本 |
-| [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | 23,112 | TypeScript | Run agents like Hermes, LangChain Deep Agents, and OpenClaw more secur |
-| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,957 | TypeScript | A self-improving RLM agent for coding workflows and long-running auton |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 199,076 | Python | Python tool for converting files and office documents to Markdown. |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162,156 | TypeScript | Production-ready platform for agentic workflow development. |
+| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,031 | Python | Langflow is a powerful tool for building and deploying AI-powered agen |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 118,354 | TypeScript | The open-source app everyone uses to manage agents at work |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 85,991 | Python | An open-source SuperAgent harness that researches, codes, and creates. |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 84,539 | Python | Transforms complex documents like PDFs into LLM-ready markdown/JSON fo |
+| [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) | 55,603 | TypeScript | Build AI Agents, Visually |
+| [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48,678 | Java | 【AI低代码平台】“低代码+零代码”双模驱动AI智能平台  AI low-code platform empowers enterprise |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 45,618 | Python | Build resilient language agents as graphs. |
+| [wshobson/agents](https://github.com/wshobson/agents) | 43,083 | Python | Intelligent automation and multi-agent orchestration for Claude Code |
+| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | 42,958 | Rust | Your Personal AI super intelligence. A brain that builds a local-first |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 41,510 | Shell | Turn Claude Code into a full game dev studio — 48 AI agents, 36 workfl |
+| [continuedev/continue](https://github.com/continuedev/continue) | 36,591 | TypeScript | ⏩ Source-controlled AI checks, enforceable in CI. Powered by the open- |
+| [huggingface/agents-course](https://github.com/huggingface/agents-course) | 35,593 | MDX | This repository contains the Hugging Face Agents Course. |
+| [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | 32,527 | Java | Conductor is an event driven agentic orchestration platform providing  |
+| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 31,930 | TypeScript | Clone any viral video with AI agents. Not just a script, the whole wor |
+| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 31,692 | Python | Deep Agents is an agent harness built on langchain and langgraph. Deep |
+| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 30,947 | Python | A lightweight, powerful framework for multi-agent workflows |
+| [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30,399 | Java | Orchestrate everything, everywhere. The open-source control plane for  |
+| [labring/FastGPT](https://github.com/labring/FastGPT) | 30,123 | TypeScript | FastGPT is a knowledge-based platform built on the LLMs, offers a comp |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 28,275 | Python | Security scanner for AI agent skills. Detect vulnerabilities, maliciou |
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | 27,133 | MDX | Open-source AI orchestration framework for building context-engineered |
+| [pascalorg/editor](https://github.com/pascalorg/editor) | 25,898 | TypeScript | Open-source 3D architectural editor with a local CLI, MCP tools, and p |
+| [activepieces/activepieces](https://github.com/activepieces/activepieces) | 25,799 | TypeScript | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI a |
+| [NirDiamant/GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents) | 25,164 | Jupyter Notebook | This repository provides tutorials and implementations for various Gen |
+| [nocobase/nocobase](https://github.com/nocobase/nocobase) | 25,063 | TypeScript | NocoBase is an open-source AI + no-code platform for building business |
+| [comet-ml/opik](https://github.com/comet-ml/opik) | 23,528 | Python | Debug, evaluate, and monitor your LLM applications, RAG systems, and a |
+| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 23,281 | TypeScript | Toonflow 是开源 AI 创作平台，融合无限画布、AI Agent 与可视化工作流，支持图像生成、视频生成、智能分镜及短剧创作。支持本 |
+| [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | 23,113 | TypeScript | Run agents like Hermes, LangChain Deep Agents, and OpenClaw more secur |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,961 | TypeScript | A self-improving RLM agent for coding workflows and long-running auton |
 | [huggingface/datasets](https://github.com/huggingface/datasets) | 21,246 | Python | 🤗 The largest hub of ready-to-use datasets for AI models with fast, ea |
-| [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 20,342 | Python | AI Native Data App Development framework with AWEL(Agentic Workflow Ex |
-| [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) | 19,958 | C++ | High-performance AI pipeline engine with a C++ core and 50+ Python-ext |
-| [windmill-labs/windmill](https://github.com/windmill-labs/windmill) | 18,767 | Rust | Code-first platform for workflows, apps and AI agents, on the fastest  |
-| [google-gemini/gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) | 18,384 | Jupyter Notebook | Get started with building Fullstack Agents using Gemini 2.5 and LangGr |
-| [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | 17,352 | Python | Auto Ontology is a Python framework for building semantic, graph-based |
-| [Arindam200/awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps) | 17,201 | Python | A collection of projects showcasing RAG, agents, workflows, and other  |
-| [cft0808/edict](https://github.com/cft0808/edict) | 17,136 | Python | 🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized A |
+| [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 20,347 | Python | AI Native Data App Development framework with AWEL(Agentic Workflow Ex |
+| [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) | 19,950 | C++ | High-performance AI pipeline engine with a C++ core and 50+ Python-ext |
+| [windmill-labs/windmill](https://github.com/windmill-labs/windmill) | 18,773 | Rust | Code-first platform for workflows, apps and AI agents, on the fastest  |
+| [google-gemini/gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) | 18,390 | Jupyter Notebook | Get started with building Fullstack Agents using Gemini 2.5 and LangGr |
+| [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | 17,951 | Python | Auto Ontology is a Python framework for building semantic, graph-based |
+| [Arindam200/awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps) | 17,212 | Python | A collection of projects showcasing RAG, agents, workflows, and other  |
+| [cft0808/edict](https://github.com/cft0808/edict) | 17,140 | Python | 🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized A |
 | [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense) | 16,928 | Python | Open source alternative to NotebookLM for teams. Join our Discord: htt |
-| [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 16,844 | TypeScript | Trigger.dev – build and deploy fully‑managed AI agents and workflows |
+| [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 16,851 | TypeScript | Trigger.dev – build and deploy fully‑managed AI agents and workflows |
 
 ---
 
@@ -312,46 +312,46 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 146,109 | Python | Collection of awesome LLM apps with AI Agents and RAG using OpenAI, An |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 120,546 | TypeScript | A Claude Code plugin that automatically captures everything Claude doe |
-| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 100,769 | Python | AI agents running research on single-GPU nanochat training automatical |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 94,892 | Python | RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG)  |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 88,184 | Python | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 81,103 | Python | AI generates natively editable PPTX from any document — real PowerPoin |
-| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 75,279 | Python | LLM驱动的 A/H/美股智能分析器，多数据源行情 + 实时新闻 + Gemini 决策仪表盘 + 多渠道推送，零成本，纯白嫖，定时运行 |
-| [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 68,751 | JavaScript | The all-in-one Desktop & Docker AI application with built-in RAG, AI a |
-| [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) | 64,096 | Python | Hindsight: Agent Memory That  Learns |
-| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 60,213 | Python | 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 |
+| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 146,332 | Python | Collection of awesome LLM apps with AI Agents and RAG using OpenAI, An |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 120,767 | TypeScript | A Claude Code plugin that automatically captures everything Claude doe |
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 100,817 | Python | AI agents running research on single-GPU nanochat training automatical |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 94,935 | Python | RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG)  |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 88,271 | Python | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 81,381 | Python | AI generates natively editable PPTX from any document — real PowerPoin |
+| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 75,450 | Python | LLM驱动的 A/H/美股智能分析器，多数据源行情 + 实时新闻 + Gemini 决策仪表盘 + 多渠道推送，零成本，纯白嫖，定时运行 |
+| [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 68,783 | JavaScript | The all-in-one Desktop & Docker AI application with built-in RAG, AI a |
+| [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) | 64,226 | Python | Hindsight: Agent Memory That  Learns |
+| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 60,393 | Python | 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 |
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 52,115 | Python | LlamaIndex is the leading document agent and OCR platform |
 | [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) | 47,170 | TypeScript | GitNexus: The Zero-Server Code Intelligence Engine -       GitNexus is |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,003 | Python | OpenViking is an open-source context database designed specifically fo |
-| [pingcap/tidb](https://github.com/pingcap/tidb) | 40,787 | Go | TiDB is built for agentic workloads that grow unpredictably, with ACID |
-| [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 38,712 | Python | Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 L |
-| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 38,439 | Go | LLM-powered framework for deep document understanding, semantic retrie |
-| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 38,283 | Python | Your AI second brain. Self-hostable. Get answers from the web or your  |
-| [datawhalechina/happy-llm](https://github.com/datawhalechina/happy-llm) | 35,138 | Jupyter Notebook | 📚 从零开始的大语言模型原理与实践教程 |
-| [topoteretes/cognee](https://github.com/topoteretes/cognee) | 33,703 | Python | Knowledge Engine for AI Agent Memory in 6 lines of code |
-| [getzep/graphiti](https://github.com/getzep/graphiti) | 33,180 | Python | Build Real-Time Knowledge Graphs for AI Agents |
-| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,259 | TypeScript | TencentDB Agent Memory delivers fully local long-term memory for AI Ag |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,059 | Python | OpenViking is an open-source context database designed specifically fo |
+| [pingcap/tidb](https://github.com/pingcap/tidb) | 40,794 | Go | TiDB is built for agentic workloads that grow unpredictably, with ACID |
+| [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 38,711 | Python | Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 L |
+| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 38,504 | Go | LLM-powered framework for deep document understanding, semantic retrie |
+| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 38,294 | Python | Your AI second brain. Self-hostable. Get answers from the web or your  |
+| [datawhalechina/happy-llm](https://github.com/datawhalechina/happy-llm) | 35,165 | Jupyter Notebook | 📚 从零开始的大语言模型原理与实践教程 |
+| [topoteretes/cognee](https://github.com/topoteretes/cognee) | 33,737 | Python | Knowledge Engine for AI Agent Memory in 6 lines of code |
+| [getzep/graphiti](https://github.com/getzep/graphiti) | 33,198 | Python | Build Real-Time Knowledge Graphs for AI Agents |
+| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,278 | TypeScript | TencentDB Agent Memory delivers fully local long-term memory for AI Ag |
 | [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) | 28,328 | Jupyter Notebook | This repository showcases various advanced techniques for Retrieval-Au |
 | [virattt/dexter](https://github.com/virattt/dexter) | 28,045 | TypeScript | An autonomous agent for deep financial research |
-| [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | 24,807 | TypeScript | Towards a More Autonomous Agent System |
-| [AccumulateMore/CV](https://github.com/AccumulateMore/CV) | 24,374 | Jupyter Notebook | ✔（已完结）超级全面的 深度学习 笔记【土堆 Pytorch】【李沐 动手学深度学习】【吴恩达 深度学习】【大飞 大模型Agent】 |
-| [vanna-ai/vanna](https://github.com/vanna-ai/vanna) | 23,782 | Python | 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via L |
-| [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB) | 23,228 | Python | 🔥 MaxKB is an open-source platform for building enterprise-grade agent |
-| [xerj-org/xerj](https://github.com/xerj-org/xerj) | 22,722 | Rust | XERJ is the new way for AI to search data. Its autoindex capability ac |
-| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | 22,598 | Rust | run agents that work for you in the background based on what you do |
+| [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | 24,864 | TypeScript | Towards a More Autonomous Agent System |
+| [AccumulateMore/CV](https://github.com/AccumulateMore/CV) | 24,381 | Jupyter Notebook | ✔（已完结）超级全面的 深度学习 笔记【土堆 Pytorch】【李沐 动手学深度学习】【吴恩达 深度学习】【大飞 大模型Agent】 |
+| [vanna-ai/vanna](https://github.com/vanna-ai/vanna) | 23,786 | Python | 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via L |
+| [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB) | 23,235 | Python | 🔥 MaxKB is an open-source platform for building enterprise-grade agent |
+| [xerj-org/xerj](https://github.com/xerj-org/xerj) | 22,874 | Rust | XERJ is the new way for AI to search data. Its autoindex capability ac |
+| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | 22,608 | Rust | run agents that work for you in the background based on what you do |
 | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | 20,643 | Python | 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG |
-| [Canner/WrenAI](https://github.com/Canner/WrenAI) | 18,425 | TypeScript | ⚡️ GenBI (Generative BI) queries any database in natural language, gen |
+| [Canner/WrenAI](https://github.com/Canner/WrenAI) | 18,437 | TypeScript | ⚡️ GenBI (Generative BI) queries any database in natural language, gen |
 | [arc53/DocsGPT](https://github.com/arc53/DocsGPT) | 18,389 | Python | Private AI platform for agents, assistants and enterprise search. Buil |
-| [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | 17,684 | Python | SQL Native Memory Layer for LLMs, AI Agents & Multi-Agent Systems |
-| [memvid/memvid](https://github.com/memvid/memvid) | 17,439 | Rust | Memory layer for AI Agents. Replace complex RAG pipelines with a serve |
-| [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | 17,008 | Go | MCP Toolbox for Databases is an open source MCP server for databases. |
-| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | 15,992 | JavaScript | ConardLi's open-source Skills collection, featuring web design, knowle |
-| [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | 15,547 | Python | Research and development (R&D) is crucial for the enhancement of indus |
-| [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | 14,024 | Python | A memory OS that makes your OpenClaw agents more personal while saving |
+| [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | 17,795 | Python | SQL Native Memory Layer for LLMs, AI Agents & Multi-Agent Systems |
+| [memvid/memvid](https://github.com/memvid/memvid) | 17,440 | Rust | Memory layer for AI Agents. Replace complex RAG pipelines with a serve |
+| [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | 17,020 | Go | MCP Toolbox for Databases is an open source MCP server for databases. |
+| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | 16,045 | JavaScript | ConardLi's open-source Skills collection, featuring web design, knowle |
+| [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | 15,552 | Python | Research and development (R&D) is crucial for the enhancement of indus |
+| [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | 14,032 | Python | A memory OS that makes your OpenClaw agents more personal while saving |
 | [googleapis/genai-toolbox](https://github.com/googleapis/genai-toolbox) | 13,959 | Go | MCP Toolbox for Databases is an open source MCP server for databases. |
-| [langchain4j/langchain4j](https://github.com/langchain4j/langchain4j) | 13,455 | Java | LangChain4j is an open-source Java library that simplifies the integra |
+| [langchain4j/langchain4j](https://github.com/langchain4j/langchain4j) | 13,458 | Java | LangChain4j is an open-source Java library that simplifies the integra |
 
 ---
 
@@ -359,46 +359,46 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 266,899 | Python | The agent that grows with you |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,476 | Python | Fine-tuning & Reinforcement Learning for LLMs. 🦥 Train OpenAI gpt-oss, |
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | 69,618 | Python | Universal memory layer for AI Agents |
-| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 50,428 | Python | "🐈 nanobot: The Ultra-Lightweight Personal AI Agent" |
-| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 48,130 | Python | CowAgent (chatgpt-on-wechat) 是基于大模型的超级AI助理，能主动思考和任务规划、访问操作系统和外部资源、创造和执 |
-| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 47,714 | Python | Agentic IM Chatbot infrastructure that integrates lots of IM platforms |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 267,161 | Python | The agent that grows with you |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,537 | Python | Fine-tuning & Reinforcement Learning for LLMs. 🦥 Train OpenAI gpt-oss, |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | 69,662 | Python | Universal memory layer for AI Agents |
+| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 50,459 | Python | "🐈 nanobot: The Ultra-Lightweight Personal AI Agent" |
+| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 48,142 | Python | CowAgent (chatgpt-on-wechat) 是基于大模型的超级AI助理，能主动思考和任务规划、访问操作系统和外部资源、创造和执 |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 47,766 | Python | Agentic IM Chatbot infrastructure that integrates lots of IM platforms |
 | [mudler/LocalAI](https://github.com/mudler/LocalAI) | 44,200 | Go | :robot: The free, Open Source alternative to OpenAI, Claude and others |
 | [zhayujie/chatgpt-on-wechat](https://github.com/zhayujie/chatgpt-on-wechat) | 42,968 | Python | CowAgent是基于大模型的超级AI助理，能主动思考和任务规划、访问操作系统和外部资源、创造和执行Skills、拥有长期记忆并不断成长。同 |
-| [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | 40,047 | Python | A generative speech model for daily dialogue. |
-| [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) | 39,042 | TypeScript | The Frontend for Agents & Generative UI. React + Angular |
+| [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | 40,050 | Python | A generative speech model for daily dialogue. |
+| [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) | 39,062 | TypeScript | The Frontend for Agents & Generative UI. React + Angular |
 | [QuivrHQ/quivr](https://github.com/QuivrHQ/quivr) | 38,972 | Python | Opiniated RAG for integrating GenAI in your apps 🧠   Focus on your pro |
-| [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 38,305 | Python | Your Personal AI Assistant; easy to install, deploy on your own machin |
-| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | 36,883 | Python | Build and run agents you can see, understand and trust. |
-| [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 34,572 | TypeScript | Free, local, open-source 24/7 Cowork app and OpenClaw for Gemini CLI,  |
-| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,646 | Rust | Fast, small, and fully autonomous AI assistant infrastructure — deploy |
+| [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 38,339 | Python | Your Personal AI Assistant; easy to install, deploy on your own machin |
+| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | 36,926 | Python | Build and run agents you can see, understand and trust. |
+| [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 34,583 | TypeScript | Free, local, open-source 24/7 Cowork app and OpenClaw for Gemini CLI,  |
+| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,653 | Rust | Fast, small, and fully autonomous AI assistant infrastructure — deploy |
 | [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 32,753 | - | The awesome collection of OpenClaw skills. 5,400+ skills filtered and  |
-| [googleworkspace/cli](https://github.com/googleworkspace/cli) | 32,565 | Rust | Google Workspace CLI — one command-line tool for Drive, Gmail, Calenda |
-| [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book) | 30,330 | Python | Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physic |
-| [simstudioai/sim](https://github.com/simstudioai/sim) | 30,237 | TypeScript | Build, deploy, and orchestrate AI agents. Sim is the central intellige |
-| [mastra-ai/mastra](https://github.com/mastra-ai/mastra) | 29,888 | TypeScript | From the team behind Gatsby, Mastra is a framework for building AI-pow |
-| [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek) | 27,719 | Python | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonom |
-| [titanwings/distilly](https://github.com/titanwings/distilly) | 26,934 | Python | Distilly — Distill how they think into reusable Skills for any Agent o |
-| [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) | 26,631 | - | 280+ free n8n automation templates — ready-to-use workflows for Gmail, |
-| [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 21,834 | TypeScript | An AI agent development platform with all-in-one visual tools, simplif |
-| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 19,931 | TypeScript | Autonomous agents for everyone |
-| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 19,273 | Python | Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发 |
+| [googleworkspace/cli](https://github.com/googleworkspace/cli) | 32,580 | Rust | Google Workspace CLI — one command-line tool for Drive, Gmail, Calenda |
+| [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book) | 30,340 | Python | Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physic |
+| [simstudioai/sim](https://github.com/simstudioai/sim) | 30,242 | TypeScript | Build, deploy, and orchestrate AI agents. Sim is the central intellige |
+| [mastra-ai/mastra](https://github.com/mastra-ai/mastra) | 29,917 | TypeScript | From the team behind Gatsby, Mastra is a framework for building AI-pow |
+| [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek) | 27,721 | Python | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonom |
+| [titanwings/distilly](https://github.com/titanwings/distilly) | 26,955 | Python | Distilly — Distill how they think into reusable Skills for any Agent o |
+| [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) | 26,646 | - | 280+ free n8n automation templates — ready-to-use workflows for Gmail, |
+| [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 21,838 | TypeScript | An AI agent development platform with all-in-one visual tools, simplif |
+| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 19,937 | TypeScript | Autonomous agents for everyone |
+| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 19,293 | Python | Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发 |
 | [xming521/WeClone](https://github.com/xming521/WeClone) | 18,445 | Python | Build a portrait of your life. Assistants that know you. Clones that t |
-| [leon-ai/leon](https://github.com/leon-ai/leon) | 17,733 | TypeScript | 🧠 Leon is your open-source personal assistant. |
-| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 17,509 | Python | Open Source framework for voice agents, multimodal apps, and realtime  |
+| [leon-ai/leon](https://github.com/leon-ai/leon) | 17,738 | TypeScript | 🧠 Leon is your open-source personal assistant. |
+| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 17,528 | Python | Open Source framework for voice agents, multimodal apps, and realtime  |
 | [modelscope/agentscope](https://github.com/agentscope-ai/agentscope) | 17,288 | Python | Build and run agents you can see, understand and trust. |
-| [yc-software/qm](https://github.com/yc-software/qm) | 16,000 | TypeScript | Multiplayer agent harness for work. https://qm.ycombinator.com |
-| [GaiZhenbiao/ChuanhuChatGPT](https://github.com/GaiZhenbiao/ChuanhuChatGPT) | 15,224 | Python | GUI for ChatGPT API and many LLMs. Supports agents, file-based QA, GPT |
+| [yc-software/qm](https://github.com/yc-software/qm) | 16,098 | TypeScript | Multiplayer agent harness for work. https://qm.ycombinator.com |
+| [GaiZhenbiao/ChuanhuChatGPT](https://github.com/GaiZhenbiao/ChuanhuChatGPT) | 15,222 | Python | GUI for ChatGPT API and many LLMs. Supports agents, file-based QA, GPT |
 | [botpress/botpress](https://github.com/botpress/botpress) | 15,014 | TypeScript | The open-source hub to build & deploy GPT/LLM Agents ⚡️ |
-| [cactus-compute/cactus](https://github.com/cactus-compute/cactus) | 14,990 | Python | Sub-50mb agentic, voice and vision intelligence for consumer devices. |
-| [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop) | 14,656 | TypeScript | Desktop Companion for Hermes Agent |
-| [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) | 13,792 | Python | YuE2: frontier music generation with symbolic planning, zero-shot cove |
+| [cactus-compute/cactus](https://github.com/cactus-compute/cactus) | 15,012 | Python | Sub-50mb agentic, voice and vision intelligence for consumer devices. |
+| [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop) | 14,659 | TypeScript | Desktop Companion for Hermes Agent |
+| [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) | 13,814 | Python | YuE2: frontier music generation with symbolic planning, zero-shot cove |
 | [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) | 13,509 | Python | Build local voice agents with open-source models |
-| [codexu/note-gen](https://github.com/codexu/note-gen) | 13,076 | TypeScript | A cross-platform Markdown AI note-taking software. |
-| [wangrongding/wechat-bot](https://github.com/wangrongding/wechat-bot) | 11,571 | JavaScript | 🤖 Multi-platform IM AI Agent for Telegram, WhatsApp, Lark, and WeChat. |
-| [TEN-framework/ten-framework](https://github.com/TEN-framework/ten-framework) | 11,249 | Python | Open-source framework for conversational voice AI agents |
+| [codexu/note-gen](https://github.com/codexu/note-gen) | 13,082 | TypeScript | A cross-platform Markdown AI note-taking software. |
+| [wangrongding/wechat-bot](https://github.com/wangrongding/wechat-bot) | 11,574 | JavaScript | 🤖 Multi-platform IM AI Agent for Telegram, WhatsApp, Lark, and WeChat. |
+| [TEN-framework/ten-framework](https://github.com/TEN-framework/ten-framework) | 11,251 | Python | Open-source framework for conversational voice AI agents |
 
 ---
 
@@ -406,37 +406,37 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [ansible/ansible](https://github.com/ansible/ansible) | 71,571 | Python | Ansible is a radically simple IT automation platform that makes your a |
-| [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 35,249 | Go | ✨ Fully autonomous AI Agents system capable of performing complex pene |
-| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 33,656 | C# | OfficeCLI is the first and best Office suite  purpose-built for AI age |
-| [camel-ai/owl](https://github.com/camel-ai/owl) | 20,199 | Python | 🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance |
-| [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent) | 14,461 | Python | Self-evolving agent: grows skill tree from 3.3K-line seed, achieving f |
-| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 13,990 | Python | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents  |
+| [ansible/ansible](https://github.com/ansible/ansible) | 71,621 | Python | Ansible is a radically simple IT automation platform that makes your a |
+| [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 35,311 | Go | ✨ Fully autonomous AI Agents system capable of performing complex pene |
+| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 33,689 | C# | OfficeCLI is the first and best Office suite  purpose-built for AI age |
+| [camel-ai/owl](https://github.com/camel-ai/owl) | 20,198 | Python | 🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance |
+| [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent) | 14,468 | Python | Self-evolving agent: grows skill tree from 3.3K-line seed, achieving f |
+| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 14,008 | Python | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents  |
 | [bytebot-ai/bytebot](https://github.com/bytebot-ai/bytebot) | 11,075 | TypeScript | Bytebot is a self-hosted AI desktop agent that automates computer task |
 | [presenton/presenton](https://github.com/presenton/presenton) | 10,845 | HTML | Open-Source AI Presentation Generator and API (Gamma, Beautiful AI, De |
-| [droidrun/mobilerun](https://github.com/droidrun/mobilerun) | 10,151 | Python | Automate your mobile devices with natural language commands - an LLM a |
-| [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig) | 9,309 | Rust | ⚙️🦀 Build modular and scalable LLM Applications in Rust |
-| [OpenBMB/XAgent](https://github.com/OpenBMB/XAgent) | 8,545 | Python | An Autonomous LLM Agent for Complex Task Solving |
+| [droidrun/mobilerun](https://github.com/droidrun/mobilerun) | 10,158 | Python | Automate your mobile devices with natural language commands - an LLM a |
+| [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig) | 9,322 | Rust | ⚙️🦀 Build modular and scalable LLM Applications in Rust |
+| [OpenBMB/XAgent](https://github.com/OpenBMB/XAgent) | 8,546 | Python | An Autonomous LLM Agent for Complex Task Solving |
 | [droidrun/droidrun](https://github.com/droidrun/droidrun) | 8,170 | Python | Automate your mobile devices with natural language commands - an LLM a |
 | [snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks) | 7,771 | - | A simple task management system for managing AI dev agents |
 | [iflytek/astron-rpa](https://github.com/iflytek/astron-rpa) | 5,530 | Java | Agent-ready RPA suite with out-of-the-box automation tools. Built for  |
-| [darkzOGx/youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent) | 5,429 | JavaScript | 🎬 Fully automated YouTube channel management with AI agents. Creates,  |
+| [darkzOGx/youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent) | 5,453 | JavaScript | 🎬 Fully automated YouTube channel management with AI agents. Creates,  |
 | [Integuru-AI/Integuru](https://github.com/Integuru-AI/Integuru) | 4,624 | Python | The first AI agent that builds permissionless integrations through rev |
 | [Paper2Poster/Paper2Poster](https://github.com/Paper2Poster/Paper2Poster) | 4,061 | Python | [NeurIPS 2025 D&B] Open-source Multi-agent Poster Generation from Pape |
 | [yuruotong1/autoMate](https://github.com/yuruotong1/autoMate) | 4,009 | Python | Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-us |
 | [yaojingang/GEOFlow](https://github.com/yaojingang/GEOFlow) | 3,313 | PHP | Open-source GEO content engineering and multi-site distribution system |
 | [Josh-XT/AGiXT](https://github.com/Josh-XT/AGiXT) | 3,212 | Python | AGiXT is a dynamic AI Agent Automation Platform that seamlessly orches |
-| [DLR-RM/rl-baselines3-zoo](https://github.com/DLR-RM/rl-baselines3-zoo) | 2,916 | Python | A training framework for Stable Baselines3 reinforcement learning agen |
+| [DLR-RM/rl-baselines3-zoo](https://github.com/DLR-RM/rl-baselines3-zoo) | 2,917 | Python | A training framework for Stable Baselines3 reinforcement learning agen |
 | [skalesapp/skales](https://github.com/skalesapp/skales) | 2,245 | TypeScript | Free AI Desktop Agent for Windows, macOS & Linux - Automate email, cal |
-| [OpenAdaptAI/OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt) | 1,904 | Python | Open Source Generative Process Automation (i.e. Generative RPA). AI-Fi |
-| [Core-Mate/OpenGUI](https://github.com/Core-Mate/OpenGUI) | 1,820 | Kotlin | OpenGUI is an Android GUI agent framework for phone-use AI that can se |
+| [OpenAdaptAI/OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt) | 1,905 | Python | Open Source Generative Process Automation (i.e. Generative RPA). AI-Fi |
+| [Core-Mate/OpenGUI](https://github.com/Core-Mate/OpenGUI) | 1,822 | Kotlin | OpenGUI is an Android GUI agent framework for phone-use AI that can se |
 | [mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse) | 1,812 | Python | Democratizing AI scientists with ToolUniverse |
 | [oxylabs/browser-agent-py](https://github.com/oxylabs/browser-agent-py) | 1,563 | - | AI Browser Agent is an advanced Browser AI tool developed by Oxylabs A |
-| [browserwing/browserwing](https://github.com/browserwing/browserwing) | 1,425 | TypeScript | BrowserWing turns your browser actions into MCP commands Or Claude Ski |
-| [yohey-w/multi-agent-shogun](https://github.com/yohey-w/multi-agent-shogun) | 1,418 | Shell | Samurai-inspired multi-agent system for Claude Code. Orchestrate paral |
+| [browserwing/browserwing](https://github.com/browserwing/browserwing) | 1,423 | TypeScript | BrowserWing turns your browser actions into MCP commands Or Claude Ski |
+| [yohey-w/multi-agent-shogun](https://github.com/yohey-w/multi-agent-shogun) | 1,417 | Shell | Samurai-inspired multi-agent system for Claude Code. Orchestrate paral |
 | [agentsdroid/agentsdroid](https://github.com/agentsdroid/agentsdroid) | 1,300 | Kotlin | AgentsDroid 🤖📱 — Sovereign Multi-Agent AI Operating System for Android |
-| [test-zeus-ai/testzeus-hercules](https://github.com/test-zeus-ai/testzeus-hercules) | 1,262 | Python | Hercules is the world’s first open-source testing agent, enabling UI,  |
-| [pikpikcu/airecon](https://github.com/pikpikcu/airecon) | 1,102 | Python | AIRecon is an autonomous cybersecurity agent that combines a self-host |
+| [test-zeus-ai/testzeus-hercules](https://github.com/test-zeus-ai/testzeus-hercules) | 1,264 | Python | Hercules is the world’s first open-source testing agent, enabling UI,  |
+| [pikpikcu/airecon](https://github.com/pikpikcu/airecon) | 1,103 | Python | AIRecon is an autonomous cybersecurity agent that combines a self-host |
 | [opencrabs/opencrabs](https://github.com/opencrabs/opencrabs) | 1,035 | Rust | The all-in-one AI agent. Build mobile apps, frontend, backend, manages |
 | [hrithikkoduri/WebRover](https://github.com/hrithikkoduri/WebRover) | 1,024 | Python | WebRover is an autonomous AI agent designed to interpret user input an |
 | [Planetary-Computers/autotab-starter](https://github.com/Planetary-Computers/autotab-starter) | 1,004 | Python | Build browser agents for real world tasks |
@@ -453,38 +453,38 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [microsoft/qlib](https://github.com/microsoft/qlib) | 50,685 | Python | Qlib is an AI-oriented Quant investment platform that aims to use AI t |
-| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 20,079 | TeX | ARIS ⚔️ (Auto-Research-In-Sleep) — Claude Code skills for autonomous M |
-| [oumi-ai/oumi](https://github.com/oumi-ai/oumi) | 9,442 | Python | Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any op |
+| [microsoft/qlib](https://github.com/microsoft/qlib) | 50,712 | Python | Qlib is an AI-oriented Quant investment platform that aims to use AI t |
+| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 20,164 | TeX | ARIS ⚔️ (Auto-Research-In-Sleep) — Claude Code skills for autonomous M |
+| [oumi-ai/oumi](https://github.com/oumi-ai/oumi) | 9,440 | Python | Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any op |
 | [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | 9,056 | Python | Fully autonomous & self-evolving research from idea to paper. Chat an  |
-| [WooooDyy/LLM-Agent-Paper-List](https://github.com/WooooDyy/LLM-Agent-Paper-List) | 8,267 | - | The paper list of the 86-page SCIS cover paper "The Rise and Potential |
-| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 7,795 | Python | A full-stack AI Red Teaming platform securing AI ecosystems via AI Inf |
-| [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | 6,826 | Python | PaperOrchestra is a multi-agent framework for automated AI research pa |
+| [WooooDyy/LLM-Agent-Paper-List](https://github.com/WooooDyy/LLM-Agent-Paper-List) | 8,266 | - | The paper list of the 86-page SCIS cover paper "The Rise and Potential |
+| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 7,810 | Python | A full-stack AI Red Teaming platform securing AI ecosystems via AI Inf |
+| [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | 6,951 | Python | PaperOrchestra is a multi-agent framework for automated AI research pa |
 | [MiroMindAI/MiroThinker](https://github.com/MiroMindAI/MiroThinker) | 6,489 | Python | MiroThinker is an open source deep research agent optimized for resear |
 | [jihe520/MathModelAgent](https://github.com/jihe520/MathModelAgent) | 6,252 | Python | 🤖📐专为数学建模设计的 Agent & skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Design |
-| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 4,665 | Python | Multi-tier framework for evaluating AI agent skills with quality gates |
-| [jmiao24/Paper2Agent](https://github.com/jmiao24/Paper2Agent) | 4,106 | Jupyter Notebook | Paper2Agent is a multi-agent AI system that automatically transforms r |
+| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 4,701 | Python | Multi-tier framework for evaluating AI agent skills with quality gates |
+| [jmiao24/Paper2Agent](https://github.com/jmiao24/Paper2Agent) | 4,117 | Jupyter Notebook | Paper2Agent is a multi-agent AI system that automatically transforms r |
 | [truera/trulens](https://github.com/truera/trulens) | 3,200 | Python | Evaluation and Tracking for LLM Experiments and AI Agents |
 | [MiroMindAI/MiroFlow](https://github.com/MiroMindAI/MiroFlow) | 3,161 | Python | 🏆 Top-1 on 5+ benchmarks | Web UI | Supports MiroThinker, Claude, Kimi |
 | [zjunlp/LLMAgentPapers](https://github.com/zjunlp/LLMAgentPapers) | 2,905 | - | Must-read Papers on LLM Agents. |
-| [Shichun-Liu/Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List) | 2,493 | - | The paper list of "Memory in the Age of AI Agents: A Survey" |
-| [trycua/acu](https://github.com/trycua/acu) | 1,816 | - | A curated list of resources about AI agents for Computer Use, includin |
+| [Shichun-Liu/Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List) | 2,494 | - | The paper list of "Memory in the Age of AI Agents: A Survey" |
+| [trycua/acu](https://github.com/trycua/acu) | 1,817 | - | A curated list of resources about AI agents for Computer Use, includin |
 | [masamasa59/ai-agent-papers](https://github.com/masamasa59/ai-agent-papers) | 1,743 | - | A collection of AI Agents papers (Updated biweekly) |
-| [bytedance/pasa](https://github.com/bytedance/pasa) | 1,674 | Python | PaSa -- an advanced paper search agent powered by large language model |
-| [MLSysOps/MLE-agent](https://github.com/MLSysOps/MLE-agent) | 1,578 | Python | 🤖 MLE-Agent: Your intelligent companion for seamless AI engineering an |
-| [PaperDebugger/paperdebugger](https://github.com/PaperDebugger/paperdebugger) | 1,558 | TypeScript | A Plugin-Based Multi-Agent System for In-Editor Academic Writing, Revi |
+| [bytedance/pasa](https://github.com/bytedance/pasa) | 1,673 | Python | PaSa -- an advanced paper search agent powered by large language model |
+| [MLSysOps/MLE-agent](https://github.com/MLSysOps/MLE-agent) | 1,577 | Python | 🤖 MLE-Agent: Your intelligent companion for seamless AI engineering an |
+| [PaperDebugger/paperdebugger](https://github.com/PaperDebugger/paperdebugger) | 1,556 | TypeScript | A Plugin-Based Multi-Agent System for In-Editor Academic Writing, Revi |
 | [rotemweiss57/gpt-newspaper](https://github.com/rotemweiss57/gpt-newspaper) | 1,485 | Python | GPT based autonomous agent designed to create personalized newspapers  |
+| [reacher-z/Awesome-CUA](https://github.com/reacher-z/Awesome-CUA) | 1,442 | Python | Open, source-backed catalog of computer-use agents: reviewed papers, G |
 | [LigphiDonk/academic-figure-generator](https://github.com/LigphiDonk/academic-figure-generator) | 1,424 | Python | AI 驱动的学术论文配图生成平台。上传论文 → AI 分析内容生成 Prompt → 一键生成高质量科研配图，还有配套的skill可在主流a |
-| [reacher-z/Awesome-CUA](https://github.com/reacher-z/Awesome-CUA) | 1,418 | Python | Open, source-backed catalog of computer-use agents: reviewed papers, G |
 | [tmgthb/Autonomous-Agents](https://github.com/tmgthb/Autonomous-Agents) | 1,391 | - | Autonomous Agents (LLMs) research papers. Updated Daily. |
 | [PaperDebugger/PaperDebugger](https://github.com/PaperDebugger/paperdebugger) | 1,384 | TypeScript | A Plugin-Based Multi-Agent System for In-Editor Academic Writing, Revi |
-| [taichengguo/LLM_MultiAgents_Survey_Papers](https://github.com/taichengguo/LLM_MultiAgents_Survey_Papers) | 1,340 | - | Large Language Model based Multi-Agents: A Survey of Progress and Chal |
+| [taichengguo/LLM_MultiAgents_Survey_Papers](https://github.com/taichengguo/LLM_MultiAgents_Survey_Papers) | 1,339 | - | Large Language Model based Multi-Agents: A Survey of Progress and Chal |
+| [Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) | 1,333 | TypeScript | LaTeX, Typst, Quarto, Calpin and Markdown editor with live collaborati |
 | [AutoTrustAI/PaperGuru-Benchmark](https://github.com/AutoTrustAI/PaperGuru-Benchmark) | 1,328 | TeX | Lifecycle-Aware Memory for long-horizon LLM agents — 66.05% on PaperBe |
-| [Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) | 1,324 | TypeScript | LaTeX, Typst, Quarto, Calpin and Markdown editor with live collaborati |
 | [PaperGuru-AI/PaperGuru-Benchmark](https://github.com/PaperGuru-AI/PaperGuru-Benchmark) | 1,278 | TeX | Lifecycle-Aware Memory for long-horizon LLM agents — 66.05% on PaperBe |
 | [Tencent/AICGSecEval](https://github.com/Tencent/AICGSecEval) | 1,143 | Python | A.S.E (AICGSecEval) is a repository-level AI-generated code security e |
 | [AgentAlphaAGI/Idea2Paper](https://github.com/AgentAlphaAGI/Idea2Paper) | 1,074 | Python | Idea2Paper Offical Demo |
-| [google-research/android_world](https://github.com/google-research/android_world) | 1,031 | Python | AndroidWorld is an environment and benchmark for autonomous agents |
+| [google-research/android_world](https://github.com/google-research/android_world) | 1,032 | Python | AndroidWorld is an environment and benchmark for autonomous agents |
 | [microsoft/WindowsAgentArena](https://github.com/microsoft/WindowsAgentArena) | 887 | Python | Windows Agent Arena (WAA) 🪟 is a scalable OS platform for testing and  |
 | [Purewhiter/mobilegym](https://github.com/Purewhiter/mobilegym) | 877 | TypeScript | MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mo |
 | [Technion-Kishony-lab/data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper) | 761 | Python | data-to-paper: Backward-traceable AI-driven scientific research |
@@ -500,46 +500,46 @@
 
 | Project | ⭐ | Language | Description |
 |---------|---:|:--------:|-------------|
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,216 | Python | AutoGPT is the vision of accessible AI for everyone, to use and to bui |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,231 | Python | AutoGPT is the vision of accessible AI for everyone, to use and to bui |
 | [Significant-Gravitas/Auto-GPT](https://github.com/Significant-Gravitas/AutoGPT) | 182,190 | Python | AutoGPT is the vision of accessible AI for everyone, to use and to bui |
-| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 171,380 | - | A complete AI agency at your fingertips** - From frontend wizards to R |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 109,355 | TypeScript | An open-source AI agent that brings the power of Gemini directly into  |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91,309 | TypeScript | Real-time global intelligence dashboard. AI-powered news aggregation,  |
+| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 172,082 | - | A complete AI agency at your fingertips** - From frontend wizards to R |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 109,415 | TypeScript | An open-source AI agent that brings the power of Gemini directly into  |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91,355 | TypeScript | Real-time global intelligence dashboard. AI-powered news aggregation,  |
 | [anthropics/skills](https://github.com/anthropics/skills) | 83,412 | Python | Public repository for Agent Skills |
-| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,316 | Python | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) |
+| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,326 | Python | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) |
 | [hiyouga/LLaMA-Factory](https://github.com/hiyouga/LlamaFactory) | 67,869 | Python | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) |
 | [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus) | 54,966 | Python | No fortress, purely open ground.  OpenManus is Coming. |
-| [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | 40,865 | - | The 500 AI Agents Projects is a curated collection of AI agent use cas |
-| [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) | 33,108 | Python | 基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版 |
+| [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | 40,888 | - | The 500 AI Agents Projects is a curated collection of AI agent use cas |
+| [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) | 33,125 | Python | 基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版 |
 | [jlowin/fastmcp](https://github.com/PrefectHQ/fastmcp) | 23,342 | Python | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| [snarktank/ralph](https://github.com/snarktank/ralph) | 22,364 | TypeScript | Ralph is an autonomous AI agent loop that runs repeatedly until all PR |
+| [snarktank/ralph](https://github.com/snarktank/ralph) | 22,380 | TypeScript | Ralph is an autonomous AI agent loop that runs repeatedly until all PR |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | 22,026 | JavaScript | Vercel's official collection of agent skills |
-| [tanweai/pua](https://github.com/tanweai/pua) | 19,906 | TypeScript | 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的sk |
-| [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) | 19,377 | Python | SkillOpt is a text-space optimizer that trains reusable natural-langua |
-| [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) | 19,014 | Python | The absolute trainer to light up AI agents. |
+| [tanweai/pua](https://github.com/tanweai/pua) | 19,910 | TypeScript | 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的sk |
+| [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) | 19,438 | Python | SkillOpt is a text-space optimizer that trains reusable natural-langua |
+| [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) | 19,015 | Python | The absolute trainer to light up AI agents. |
 | [nukeop/nuclear](https://github.com/nukeop/nuclear) | 18,540 | TypeScript | Streaming music player that finds free music for you |
-| [transitive-bullshit/agentic](https://github.com/transitive-bullshit/agentic) | 18,076 | TypeScript | Your API ⇒ Paid MCP. Instantly. |
+| [transitive-bullshit/agentic](https://github.com/transitive-bullshit/agentic) | 18,074 | TypeScript | Your API ⇒ Paid MCP. Instantly. |
 | [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) | 16,310 | TypeScript | Agentic AI Infrastructure for magnifying HUMAN capabilities. |
 | [danielmiessler/Personal_AI_Infrastructure](https://github.com/danielmiessler/Personal_AI_Infrastructure) | 16,032 | TypeScript | Agentic AI Infrastructure for magnifying HUMAN capabilities. |
 | [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) | 15,947 | Python | 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili |
-| [google/ax](https://github.com/google/ax) | 14,954 | Go | Google's open agentic orchestrator |
+| [google/ax](https://github.com/google/ax) | 14,972 | Go | Google's open agentic orchestrator |
 | [LlamaChinese/Llama-Chinese](https://github.com/LlamaChinese/Llama-Chinese) | 14,755 | Python | Llama中文社区，实时汇总最新Llama学习资料，构建最好的中文Llama大模型开源生态，完全开源可商用 |
 | [LlamaFamily/Llama-Chinese](https://github.com/LlamaFamily/Llama-Chinese) | 14,742 | Python | Llama中文社区，实时汇总最新Llama学习资料，构建最好的中文Llama大模型开源生态，完全开源可商用 |
-| [xszyou/Fay](https://github.com/xszyou/Fay) | 13,661 | Python | fay是一个帮助数字人（2.5d、3d、移动、pc、网页）或大语言模型（openai兼容、deepseek）连通业务系统的agent框架。 |
-| [ccfos/nightingale](https://github.com/ccfos/nightingale) | 13,528 | Go | Open-source, self-hosted alerting for metrics, logs, and databases. In |
-| [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) | 13,485 | Rust | Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents. |
+| [xszyou/Fay](https://github.com/xszyou/Fay) | 13,665 | Python | fay是一个帮助数字人（2.5d、3d、移动、pc、网页）或大语言模型（openai兼容、deepseek）连通业务系统的agent框架。 |
+| [ccfos/nightingale](https://github.com/ccfos/nightingale) | 13,527 | Go | Open-source, self-hosted alerting for metrics, logs, and databases. In |
+| [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) | 13,499 | Rust | Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents. |
 | [calesthio/Crucix](https://github.com/calesthio/Crucix) | 12,086 | JavaScript | Your personal intelligence agent. Watches the world from multiple data |
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | 11,894 | Markdown | A collection of agent skills that help you build great interfaces. |
 | [jd-opensource/joyagent-jdgenie](https://github.com/jd-opensource/joyagent-jdgenie) | 11,407 | Java | 开源的端到端产品级通用智能体 |
-| [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) | 11,332 | HTML | Agent skill that generates rich HTML pages or slide decks for diagrams |
+| [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) | 11,350 | HTML | Agent skill that generates rich HTML pages or slide decks for diagrams |
 | [trycompai/crm](https://github.com/trycompai/crm) | 11,168 | TypeScript | Comp AI CRM is an open source, CRM designed for AI agents. Agentic-fir |
 | [google/skills](https://github.com/google/skills) | 10,520 | Python | Agent Skills for Google products and technologies |
 | [huggingface/skills](https://github.com/huggingface/skills) | 9,270 | Python | Give your agents the power of the Hugging Face ecosystem |
 | [apache/hertzbeat](https://github.com/apache/hertzbeat) | 7,481 | Java | An AI-powered next-generation open source real-time observability syst |
-| [openai/openai-realtime-agents](https://github.com/openai/openai-realtime-agents) | 7,023 | TypeScript | This is a simple demonstration of more advanced, agentic patterns buil |
-| [rivet-dev/rivet](https://github.com/rivet-dev/rivet) | 7,003 | Rust | Rivet Actors are the primitive for stateful workloads. Built for AI ag |
+| [openai/openai-realtime-agents](https://github.com/openai/openai-realtime-agents) | 7,022 | TypeScript | This is a simple demonstration of more advanced, agentic patterns buil |
+| [rivet-dev/rivet](https://github.com/rivet-dev/rivet) | 7,004 | Rust | Rivet Actors are the primitive for stateful workloads. Built for AI ag |
 | [MineDojo/Voyager](https://github.com/MineDojo/Voyager) | 6,705 | JavaScript | An Open-Ended Embodied Agent with Large Language Models |
-| [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) | 6,671 | TypeScript | The agent-native LLM router for OpenClaw. 41+ models, <1ms routing, US |
+| [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) | 6,673 | TypeScript | The agent-native LLM router for OpenClaw. 41+ models, <1ms routing, US |
 
 ---
 
@@ -556,4 +556,4 @@ Pull requests welcome!
 
 ---
 
-<p align="center"><sub>✨ Auto-curated · 2026-11-29 20:45:04</sub></p>
+<p align="center"><sub>✨ Auto-curated · 2026-11-30 20:42:28</sub></p>
